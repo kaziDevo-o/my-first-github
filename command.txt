@@ -1,6 +1,8 @@
 #one time each prohrct to start git 
 git init
+# every time add .
 git add .
+# every time commit
 git commit -m "first commit"
 git branch -M main
 git remote add origin https://github.com/kaziDevo-o/my-first-github.git
